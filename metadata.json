@@ -1,0 +1,6 @@
+{
+  "name": "Зимний Киев: Почтовая площадь",
+  "description": "Интерактивная 3D-прогулка по заснеженной Почтовой площади в Киеве с действующим фуникулёром, станцией метро и видом на Днепр.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
